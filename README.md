@@ -67,7 +67,6 @@ I’m always open to discussing:
 ## 📫 Contact
 
 - **LinkedIn:** [elkana-molson](https://www.linkedin.com/in/elkana-molson/)
-- **Email:** [elkanamol@gmail.com](mailto:elkanamol@gmail.com)
 - **GitHub:** [@elkanamol](https://github.com/elkanamol)
 
 ---
